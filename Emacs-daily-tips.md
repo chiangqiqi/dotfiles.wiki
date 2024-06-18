@@ -7,3 +7,7 @@ use `embrace`
 
 ## how to mark content between quotes
 `er/mark-inside-quotes`
+
+
+## use emacs org mode to browse web
+https://github.com/alphapapa/org-web-tools
