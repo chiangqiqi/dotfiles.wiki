@@ -11,3 +11,6 @@ use `embrace`
 
 ## use emacs org mode to browse web
 https://github.com/alphapapa/org-web-tools
+
+## Dired, show sub directory contents in current buffer
+`dired-maybe-insert-subdir`
