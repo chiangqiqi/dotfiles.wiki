@@ -14,3 +14,6 @@ https://github.com/alphapapa/org-web-tools
 
 ## Dired, show sub directory contents in current buffer
 `dired-maybe-insert-subdir`
+
+## Go to the worktree file in magit diff
+`magit-diff-visit-file-other-window`
