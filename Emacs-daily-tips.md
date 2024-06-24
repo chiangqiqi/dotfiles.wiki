@@ -17,3 +17,9 @@ https://github.com/alphapapa/org-web-tools
 
 ## Go to the worktree file in magit diff
 `magit-diff-visit-file-other-window`
+
+
+## org import a perticular file into buffer 
+`#+begin_src emacs-lisp`
+`(org-table-import "~/Downloads/download.csv" ",")`
+`#+end_src`
