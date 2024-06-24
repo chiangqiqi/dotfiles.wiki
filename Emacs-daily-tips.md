@@ -20,6 +20,4 @@ https://github.com/alphapapa/org-web-tools
 
 
 ## org import a perticular file into buffer 
-`#+begin_src emacs-lisp`
 `(org-table-import "~/Downloads/download.csv" ",")`
-`#+end_src`
