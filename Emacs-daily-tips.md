@@ -21,3 +21,6 @@ https://github.com/alphapapa/org-web-tools
 
 ## org import a perticular file into buffer 
 `(org-table-import "~/Downloads/download.csv" ",")`
+
+## org 修改时间
+`org-timestamp-up` 会按照 cursor 所在的位置来修改对应的时间
