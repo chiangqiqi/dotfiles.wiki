@@ -1,6 +1,7 @@
-
-
 # Daily Tips
+
+## we want to install emacs that is build with native comp
+https://github.com/d12frosted/homebrew-emacs-plus
 
 ## what if I want to quote a region or quickly replace them
 use `embrace`
